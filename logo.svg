@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 160" width="520" height="160">
+  <!-- כיוון B: משושה פולימר שבנוי משלושה חיצי מיחזור, האות M (מאיר) בירוק במרכז -->
+  <g transform="translate(390 20)">
+    <g id="seg">
+      <polyline points="64.6,18.6 98.1,38 98.1,67" fill="none" stroke="#0B3B4A" stroke-width="9" stroke-linejoin="round"/>
+      <polygon points="90.6,65 105.6,65 98.1,78" fill="#0B3B4A"/>
+    </g>
+    <g transform="rotate(120 60 60)">
+      <polyline points="64.6,18.6 98.1,38 98.1,67" fill="none" stroke="#1F9D6B" stroke-width="9" stroke-linejoin="round"/>
+      <polygon points="90.6,65 105.6,65 98.1,78" fill="#1F9D6B"/>
+    </g>
+    <g transform="rotate(240 60 60)">
+      <polyline points="64.6,18.6 98.1,38 98.1,67" fill="none" stroke="#8BD346" stroke-width="9" stroke-linejoin="round"/>
+      <polygon points="90.6,65 105.6,65 98.1,78" fill="#8BD346"/>
+    </g>
+    <polyline points="44,75 44,45 60,62 76,45 76,75" fill="none" stroke="#1F9D6B" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g font-family="Rubik, 'Segoe UI', Arial, sans-serif" text-anchor="end">
+    <text x="370" y="80" font-size="52" font-weight="800" fill="#0B3B4A">מרום מיחזור</text>
+    <text x="370" y="108" font-size="15" font-weight="700" letter-spacing="5" fill="#1F9D6B">MAROM RECYCLING</text>
+    <text x="370" y="134" font-size="16" fill="#5B6B70">גרגירי פלסטיק ממוחזר</text>
+  </g>
+</svg>
